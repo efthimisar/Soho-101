@@ -1,0 +1,112 @@
+{
+ "format": 1,
+ "match": "name",
+ "valueY": 217,
+ "pages": [
+  {
+   "name": "PLAY",
+   "left": "soho101p1-left.png",
+   "right": "soho101p1-right.png",
+   "params": [
+    "PATCH",
+    "VOLUME",
+    "TUNE",
+    "TRANSPOSE",
+    "PORTA MODE",
+    "GLIDE",
+    "VELOCITY",
+    "QUALITY"
+   ]
+  },
+  {
+   "name": "OSCILLATOR",
+   "left": "soho101p2-left.png",
+   "right": "soho101p2-right.png",
+   "params": [
+    "RANGE",
+    "VCO MOD",
+    "PULSE WIDTH",
+    "PWM SOURCE",
+    "PULSE",
+    "SAW",
+    "SUB OSC",
+    "SUB MODE"
+   ]
+  },
+  {
+   "name": "FILTER",
+   "left": "soho101p3-left.png",
+   "right": "soho101p3-right.png",
+   "params": [
+    "VCF FREQ",
+    "VCF RES",
+    "VCF ENV",
+    "VCF MOD",
+    "KEY TRACK",
+    "NOISE",
+    "VCA MODE",
+    "ENV TRIGGER"
+   ]
+  },
+  {
+   "name": "ENVELOPE",
+   "left": "soho101p4-left.png",
+   "right": "soho101p4-right.png",
+   "params": [
+    "ATTACK",
+    "DECAY",
+    "SUSTAIN",
+    "RELEASE",
+    "LFO RATE",
+    "LFO WAVE",
+    "LFO SYNC",
+    "DIVISION"
+   ]
+  },
+  {
+   "name": "CIRCUIT BENT",
+   "left": "soho101p5-left.png",
+   "right": "soho101p5-right.png",
+   "params": [
+    "CIRCUIT",
+    "OVERDRIVE",
+    "TRIANGLE",
+    "PWM MOD",
+    "FM SOURCE",
+    "FM DEPTH",
+    "LFO RANGE",
+    "KEY RESET"
+   ]
+  },
+  {
+   "name": "PERFORMANCE",
+   "left": "soho101p6-left.png",
+   "right": "soho101p6-right.png",
+   "params": [
+    "BEND VCO",
+    "BEND VCF",
+    "BEND LFO",
+    "PITCH",
+    "MOD WHEEL",
+    "HOLD",
+    "PAN",
+    "OUTPUT"
+   ]
+  },
+  {
+   "name": "ARPEGGIO",
+   "left": "soho101p7-left.png",
+   "right": "soho101p7-right.png",
+   "params": [
+    "ARP MODE",
+    "HOLD",
+    "CLOCK",
+    "LFO RATE",
+    "LOAD",
+    "REST",
+    "LEGATO",
+    "PLAY"
+   ]
+  }
+ ]
+}

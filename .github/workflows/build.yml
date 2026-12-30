@@ -1,0 +1,52 @@
+name: Build (macOS, Apple Silicon)
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['tools/update.sh', '.github/workflows/updater.yml', 'README.md']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mac:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_ARCHITECTURES=arm64 -DSOHO101_TESTS=ON
+      - name: Build
+        run: cmake --build build --config Release -j 3
+      - name: Tests
+        run: ./build/soho101_test_artefacts/Release/soho101_test "$RUNNER_TEMP/test"
+      - name: Package
+        run: |
+          mkdir out
+          cp -R "build/Soho101_artefacts/Release/VST3/SOHO-101.vst3" out/
+          test -f "out/SOHO-101.vst3/Contents/Resources/S88/s88.json"
+          codesign --verify --deep --strict "out/SOHO-101.vst3"
+          cp LICENSE README.md out/
+          cd out && zip -qry ../SOHO-101-mac.zip .
+      - name: pluginval
+        run: |
+          curl -sSLo pluginval.zip https://github.com/Tracktion/pluginval/releases/download/v1.0.3/pluginval_macOS.zip
+          unzip -q pluginval.zip
+          ./pluginval.app/Contents/MacOS/pluginval --strictness-level 8 --validate "$PWD/out/SOHO-101.vst3"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SOHO-101-mac
+          path: SOHO-101-mac.zip
+      - name: Release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "build-${{ github.run_number }}" --target "$GITHUB_SHA" SOHO-101-mac.zip \
+            --title "SOHO-101 build ${{ github.run_number }}" \
+            --notes "VST3, Apple Silicon. Commit ${{ github.sha }}"
+      - name: Keep only the latest 3 releases
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release list --limit 100 --json tagName --jq '.[].tagName' | tail -n +4 | while read -r tag; do
+            gh release delete "$tag" --yes --cleanup-tag
+          done

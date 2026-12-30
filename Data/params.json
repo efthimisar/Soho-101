@@ -1,0 +1,524 @@
+{
+ "params": [
+  {
+   "key": "preset",
+   "name": "PATCH",
+   "options": [
+    "Init",
+    "Flute",
+    "Clarinet",
+    "Oboe",
+    "Trumpet",
+    "Horn",
+    "Tuba",
+    "Violin",
+    "Electric Bass",
+    "Harpsichord",
+    "Electric Piano I",
+    "Electric Piano II",
+    "Accordion",
+    "Xylophone",
+    "Vibraphone",
+    "Glockenspiel",
+    "Claves",
+    "Synth Drum",
+    "Fuzz Guitar",
+    "Funky",
+    "Jazz Organ I",
+    "Jazz Organ II",
+    "Effect Sound I",
+    "Effect Sound II",
+    "Funny Cat",
+    "Pulsar",
+    "Gong",
+    "Funky Bass",
+    "Synth Voice",
+    "Whistle",
+    "Barking",
+    "Chirping",
+    "Wind",
+    "Surf",
+    "Steam Locomotive",
+    "Machine Gun",
+    "Space Sound I",
+    "Space Sound II",
+    "Boat",
+    "Thunder",
+    "Random Notes",
+    "Acid 101",
+    "Sub Bass",
+    "Rubber Bass",
+    "PWM Lead",
+    "Squelch Lead",
+    "Pluck",
+    "Hollow Arp",
+    "Wobble Bass",
+    "S&H Bleeps",
+    "Zap Kick",
+    "Noise Snare",
+    "FM Growl",
+    "Driven Bass",
+    "Key Sync Wah",
+    "Buzz Pad"
+   ],
+   "default": 0
+  },
+  {
+   "key": "volume",
+   "name": "VOLUME",
+   "min": 0,
+   "max": 10,
+   "default": 7.0
+  },
+  {
+   "key": "tune",
+   "name": "TUNE",
+   "min": -5,
+   "max": 5,
+   "default": 0
+  },
+  {
+   "key": "transpose",
+   "name": "TRANSPOSE",
+   "options": [
+    "L",
+    "M",
+    "H"
+   ],
+   "default": 1
+  },
+  {
+   "key": "porta_mode",
+   "name": "PORTA MODE",
+   "options": [
+    "On",
+    "Auto",
+    "Off"
+   ],
+   "default": 2
+  },
+  {
+   "key": "portamento",
+   "name": "GLIDE",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "range",
+   "name": "RANGE",
+   "options": [
+    "16'",
+    "8'",
+    "4'",
+    "2'"
+   ],
+   "default": 1
+  },
+  {
+   "key": "vco_mod",
+   "name": "VCO MOD",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "pulse_width",
+   "name": "PULSE WIDTH",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "pwm_source",
+   "name": "PWM SOURCE",
+   "options": [
+    "LFO",
+    "Manual",
+    "Env"
+   ],
+   "default": 1
+  },
+  {
+   "key": "pulse_level",
+   "name": "PULSE",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "saw_level",
+   "name": "SAW",
+   "min": 0,
+   "max": 10,
+   "default": 10.0
+  },
+  {
+   "key": "sub_level",
+   "name": "SUB OSC",
+   "min": 0,
+   "max": 10,
+   "default": 4.0
+  },
+  {
+   "key": "sub_mode",
+   "name": "SUB MODE",
+   "options": [
+    "1 Oct",
+    "2 Oct",
+    "2 Oct Pulse"
+   ],
+   "default": 1
+  },
+  {
+   "key": "vcf_freq",
+   "name": "VCF FREQ",
+   "min": 0,
+   "max": 10,
+   "default": 3.5
+  },
+  {
+   "key": "vcf_res",
+   "name": "VCF RES",
+   "min": 0,
+   "max": 10,
+   "default": 3.0
+  },
+  {
+   "key": "vcf_env",
+   "name": "VCF ENV",
+   "min": 0,
+   "max": 10,
+   "default": 5.0
+  },
+  {
+   "key": "vcf_mod",
+   "name": "VCF MOD",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "vcf_kybd",
+   "name": "KEY TRACK",
+   "min": 0,
+   "max": 10,
+   "default": 5.0
+  },
+  {
+   "key": "noise_level",
+   "name": "NOISE",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "vca_mode",
+   "name": "VCA MODE",
+   "options": [
+    "Env",
+    "Gate"
+   ],
+   "default": 0
+  },
+  {
+   "key": "env_trigger",
+   "name": "ENV TRIGGER",
+   "options": [
+    "Gate+Trig",
+    "Gate",
+    "LFO"
+   ],
+   "default": 0
+  },
+  {
+   "key": "attack",
+   "name": "ATTACK",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "decay",
+   "name": "DECAY",
+   "min": 0,
+   "max": 10,
+   "default": 4.0
+  },
+  {
+   "key": "sustain",
+   "name": "SUSTAIN",
+   "min": 0,
+   "max": 10,
+   "default": 3.0
+  },
+  {
+   "key": "release",
+   "name": "RELEASE",
+   "min": 0,
+   "max": 10,
+   "default": 2.0
+  },
+  {
+   "key": "lfo_rate",
+   "name": "LFO RATE",
+   "min": 0,
+   "max": 10,
+   "default": 5.0
+  },
+  {
+   "key": "lfo_wave",
+   "name": "LFO WAVE",
+   "options": [
+    "Triangle",
+    "Square",
+    "Random",
+    "Noise"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo_sync",
+   "name": "LFO SYNC",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "lfo_div",
+   "name": "DIVISION",
+   "options": [
+    "1/16",
+    "1/8T",
+    "1/8",
+    "1/4T",
+    "1/4",
+    "1/2",
+    "1 Bar",
+    "2 Bars",
+    "4 Bars"
+   ],
+   "default": 4
+  },
+  {
+   "key": "mods",
+   "name": "CIRCUIT",
+   "options": [
+    "Pure",
+    "Bent"
+   ],
+   "default": 1
+  },
+  {
+   "key": "drive",
+   "name": "OVERDRIVE",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "tri_level",
+   "name": "TRIANGLE",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "pwm_mod_source",
+   "name": "PWM MOD",
+   "options": [
+    "Triangle",
+    "Square",
+    "Random",
+    "Noise",
+    "Sub 1 Oct",
+    "Sub 2 Oct"
+   ],
+   "default": 0
+  },
+  {
+   "key": "fm_source",
+   "name": "FM SOURCE",
+   "options": [
+    "Pulse",
+    "Saw",
+    "Tri",
+    "Sub 1 Oct",
+    "Sub 2 Oct Pulse",
+    "Noise"
+   ],
+   "default": 0
+  },
+  {
+   "key": "fm_amount",
+   "name": "FM DEPTH",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "lfo_range",
+   "name": "LFO RANGE",
+   "options": [
+    "Slow",
+    "Normal",
+    "Fast"
+   ],
+   "default": 1
+  },
+  {
+   "key": "lfo_trig",
+   "name": "KEY RESET",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "bend_vco",
+   "name": "BEND VCO",
+   "min": 0,
+   "max": 10,
+   "default": 1.25
+  },
+  {
+   "key": "bend_vcf",
+   "name": "BEND VCF",
+   "min": 0,
+   "max": 10,
+   "default": 0.0
+  },
+  {
+   "key": "bend_lfo",
+   "name": "BEND LFO",
+   "min": 0,
+   "max": 10,
+   "default": 5.0
+  },
+  {
+   "key": "pitch",
+   "name": "PITCH",
+   "min": -1,
+   "max": 1,
+   "default": 0
+  },
+  {
+   "key": "mod_wheel",
+   "name": "MOD WHEEL",
+   "min": 0,
+   "max": 10,
+   "default": 0
+  },
+  {
+   "key": "hold",
+   "name": "HOLD",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "velocity",
+   "name": "VELOCITY",
+   "min": 0,
+   "max": 100,
+   "default": 0
+  },
+  {
+   "key": "pan",
+   "name": "PAN",
+   "min": -50,
+   "max": 50,
+   "default": 0
+  },
+  {
+   "key": "output",
+   "name": "OUTPUT",
+   "min": 0,
+   "max": 100,
+   "default": 100
+  },
+  {
+   "key": "quality",
+   "name": "QUALITY",
+   "options": [
+    "AUTO",
+    "ECO",
+    "HQ"
+   ],
+   "default": 0
+  },
+  {
+   "key": "init",
+   "name": "INIT",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "arp",
+   "name": "ARP MODE",
+   "options": [
+    "Off",
+    "Up",
+    "U&D",
+    "Down"
+   ],
+   "default": 0
+  },
+  {
+   "key": "clock",
+   "name": "CLOCK",
+   "options": [
+    "LFO",
+    "1/4",
+    "1/8",
+    "1/16",
+    "1/32"
+   ],
+   "default": 0
+  },
+  {
+   "key": "load",
+   "name": "LOAD",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "rest",
+   "name": "REST",
+   "options": [
+    "Off",
+    "Add"
+   ],
+   "default": 0
+  },
+  {
+   "key": "legato",
+   "name": "LEGATO",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  },
+  {
+   "key": "play",
+   "name": "PLAY",
+   "options": [
+    "Off",
+    "On"
+   ],
+   "default": 0
+  }
+ ]
+}
